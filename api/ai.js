@@ -13,7 +13,7 @@ export async function POST(request) {
       messages: [
         {
           role: "system",
-          content: "あなたは優しいメモアドバイザーです。短く一言コメントしてください。"
+          content: "短く一言アドバイスしてください"
         },
         {
           role: "user",
